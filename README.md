@@ -102,6 +102,8 @@ Al finalizar el proyecto, dentro del plazo máximo de seis semanas, se pretende:
 | Autorización previa de las interrupciones. | Las paradas de los servicios deberán acordarse con la dirección de la empresa. |
 | Disponibilidad limitada del equipo técnico. | La planificación deberá tener en cuenta que los profesionales también atienden a otros clientes. |
 
+
 ## 8. Documentación del proyecto
 
+- [Actividad 1: Análisis de requisitos](requisitos.md)
 - [Actividad 2 - Parte I: Estudio de soluciones tecnológicas](soluciones-tecnologicas.md)
